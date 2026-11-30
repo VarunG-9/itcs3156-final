@@ -1,3 +1,10 @@
+---
+title: "Predicting the NBA Champion with Machine Learning"
+subtitle: "ITCS 3156 Final Project"
+author: "Varun G"
+date: "November 30, 2026"
+---
+
 # Predicting the NBA Champion with Machine Learning
 **ITCS / ML Final Project**
 
@@ -128,3 +135,7 @@ Reality check. The dataset ends in June 2023, but the 2024 Finals have since bee
 The calibration plot shows every model over-predicts home wins on the test seasons. Home teams won 61.5% of training games but only 55.7% of test games (the 2020 "bubble" had no crowds, and home advantage has been shrinking for years). That is concept drift: the relationship the model learned has changed over time.
 
 A simple fix is to weight recent seasons more heavily: sample weight = 0.5^((2018 − season) / half-life). The test below uses logistic regression, the best model above.
+
+## GitHub Repository
+
+<https://github.com/VarunG-9/itcs3156-final.git>
